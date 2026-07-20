@@ -1,10 +1,12 @@
 # depslib dependency file v1.0
 1784493060 source:c:\users\hp\desktop\l1 gl\algo&c&py\langagec\projets\calculatrice\calculatrice.c
 
-1784498611 source:c:\users\hp\desktop\l1 gl\algo&c&py\langagec\projets\calculatrice\main.c
+1784499757 source:c:\users\hp\desktop\l1 gl\algo&c&py\langagec\projets\calculatrice\main.c
 	<stdio.h>
 	<stdlib.h>
-	"calculatrice.h"
+	<string.h>
+	<winsock2.h>
+	<ws2tcpip.h>
 
 1784493376 c:\users\hp\desktop\l1 gl\algo&c&py\langagec\projets\calculatrice\calculatrice.h
 

@@ -15,6 +15,7 @@ printf("\n2:MULTIPLICATION");
 printf("\n3:SOUSTRACTION");
 printf("\n4:DIVISION");
 printf("\n5:QUITTER");
+printf("HISTORIQUE");
 printf("\n veuillez entrez votre choix\n");
 scanf("%d",&choix);
   if(choix>=1 && choix<=4){
